@@ -285,3 +285,14 @@ dialog[open] { display: flex; flex-direction: column; animation: pop .2s ease-ou
 .doc-quals { font-weight: 600; color: var(--ink-2); margin: 0 0 .4rem; }
 .doc-rating { font-weight: 700; color: #b7791f; margin: 0 0 1rem; }
 .doc-rating span { color: var(--ink-2); font-weight: 400; font-size: .92rem; }
+
+/* Brochure additions: Urdu tagline, home care strip */
+.urdu { font-size: 1.1rem; line-height: 1.9; text-wrap: balance; color: var(--teal); margin: -.4rem 0 1.2rem; text-align: right; }
+.home-care { margin-top: 1.6rem; display: grid; grid-template-columns: 1fr 1fr auto; gap: 1.2rem; align-items: center;
+  background: #eef0fb; border: 1px solid #c3c6ec; border-radius: var(--radius); padding: 1.4rem 1.6rem; }
+.home-care > div:not(.home-care-ctas) { display: flex; gap: .8rem; align-items: flex-start; }
+.home-care span { font-size: 1.7rem; line-height: 1; }
+.home-care p { margin: .2rem 0 0; color: var(--ink-2); font-size: .93rem; }
+.home-care-ctas { display: flex; flex-direction: column; gap: .5rem; }
+.home-care-ctas .btn-whatsapp { margin-top: 0; }
+@media (max-width: 960px) { .home-care { grid-template-columns: 1fr; } .home-care-ctas { flex-direction: row; flex-wrap: wrap; } }

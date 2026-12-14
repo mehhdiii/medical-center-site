@@ -8,7 +8,7 @@ A prototype website for Ghazi Medical Centre. It is a static site (HTML, CSS and
 
 ## Contents
 - Hours: Monday – Saturday, 5:00 PM – 10:00 PM for all services
-- Services: general physician, gynaecology consultation, pregnancy check-up, ultrasound, cardiologist (on call), psychologist, physiotherapy and HydraFacial
+- Services (from the clinic brochure): general physician, gynaecology, pregnancy check-up, paediatrics & child health, medical specialist, ultrasound, laboratory, cardiologist (on call), neurophysician, clinical psychologist, physiotherapy and HydraFacial; plus home visits for emergency patients and nursing services
 - Doctor profile: Dr. Ruqiya Abbas, Senior Gynaecologist & General Physician
 - A 3-step booking flow (service → date and time → details) with a choice of WhatsApp, SMS or phone-call confirmation
 - FAQ, contact details, clinic hours and a contact form
@@ -16,7 +16,7 @@ A prototype website for Ghazi Medical Centre. It is a static site (HTML, CSS and
 
 ## Still needed from the clinic
 - Dr. Abbas's photo and any further qualifications (e.g. FCPS)
-- Names of the cardiologist, psychologist and physiotherapist (if they should be listed)
+- Names of the visiting specialists (child specialist, medical specialist, cardiologist, neurophysician, psychologist, physiotherapist) (if they should be listed)
 - Confirmation of the services list; prices if they should be shown
 
 ## Run locally
