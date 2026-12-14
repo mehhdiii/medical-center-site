@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nova Medical Center — Care for the whole family</title>
+  <meta name="description" content="Nova Medical Center: family medicine, cardiology, pediatrics, women's health, lab and imaging. Book an appointment online in under a minute." />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230e7c7b'/><path d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='white'/></svg>" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="demo-banner">Prototype — fictional clinic, sample data. Bookings are not sent anywhere.</div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="logo" aria-label="Nova Medical Center home">
+        <span class="logo-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8"/><path d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z"/></svg>
+        </span>
+        <span class="logo-text">Nova <small>Medical Center</small></span>
+      </a>
+      <nav class="main-nav" id="main-nav" aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#doctors">Doctors</a>
+        <a href="#insurance">Insurance</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="header-actions">
+        <a href="tel:+15550100200" class="emergency-link" aria-label="Emergency line">
+          <span class="pulse" aria-hidden="true"></span> 24/7: (555) 010-0200
+        </a>
+        <button class="btn btn-primary" data-open-booking>Book appointment</button>
+        <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <p class="eyebrow">Accepting new patients</p>
+          <h1>Care for the whole family, <span>without the wait.</span></h1>
+          <p class="lead">Twelve specialists, an on-site lab and imaging, all under one roof. Book online in under a minute and get a reminder before your visit.</p>
+          <div class="hero-ctas">
+            <button class="btn btn-primary btn-lg" data-open-booking>Book an appointment</button>
+            <a href="#doctors" class="btn btn-ghost btn-lg">Find a doctor</a>
+          </div>
+          <ul class="hero-proof">
+            <li><strong>4.9</strong> ★ from 1,200+ patient reviews</li>
+            <li><strong>Same-day</strong> appointments available</li>
+          </ul>
+        </div>
+        <div class="hero-card" aria-label="Clinic at a glance">
+          <div class="glance-row">
+            <div class="glance-icon">🕘</div>
+            <div><strong>Open today</strong><br><span id="today-hours">8:00 AM – 8:00 PM</span></div>
+          </div>
+          <div class="glance-row">
+            <div class="glance-icon">📍</div>
+            <div><strong>120 Harbor Avenue</strong><br>Free parking · Wheelchair accessible</div>
+          </div>
+          <div class="glance-row">
+            <div class="glance-icon">🩺</div>
+            <div><strong>Next available slot</strong><br><span id="next-slot">Today, 2:30 PM</span></div>
+          </div>
+          <button class="btn btn-primary btn-block" data-open-booking>Reserve this slot</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICES -->
+    <section id="services" class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Our services</p>
+          <h2>Specialist care, one address</h2>
+          <p>From routine check-ups to diagnostics, your records follow you between departments, so you never repeat your story.</p>
+        </div>
+        <div class="services-grid" id="services-grid"></div>
+      </div>
+    </section>
+
+    <!-- DOCTORS -->
+    <section id="doctors" class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Our team</p>
+          <h2>Meet our doctors</h2>
+          <p>Board-certified physicians who take the time to listen.</p>
+        </div>
+        <div class="filter-bar" role="group" aria-label="Filter doctors by department" id="doctor-filters"></div>
+        <div class="doctors-grid" id="doctors-grid"></div>
+      </div>
+    </section>
+
+    <!-- WHY US / STATS -->
+    <section class="section stats-section">
+      <div class="container stats">
+        <div><strong>15+</strong><span>years serving the community</span></div>
+        <div><strong>12</strong><span>specialists on staff</span></div>
+        <div><strong>&lt;15 min</strong><span>average waiting time</span></div>
+        <div><strong>24/7</strong><span>emergency phone line</span></div>
+      </div>
+    </section>
+
+    <!-- INSURANCE -->
+    <section id="insurance" class="section">
+      <div class="container insurance-wrap">
+        <div>
+          <p class="eyebrow">Insurance &amp; pricing</p>
+          <h2>Clear prices, no surprises</h2>
+          <p>We work with most major insurers. Not insured? Here are our self-pay prices for common visits.</p>
+          <div class="insurers">
+            <span>BlueShield</span><span>MediCare+</span><span>Allianz Care</span><span>Cigna</span><span>AXA Health</span><span>Aetna</span>
+          </div>
+          <p class="muted small">Don't see your insurer? <a href="#contact">Contact us</a>; we'll check for you.</p>
+        </div>
+        <table class="price-table">
+          <caption class="sr-only">Self-pay prices</caption>
+          <thead><tr><th>Service</th><th>Self-pay from</th></tr></thead>
+          <tbody>
+            <tr><td>General consultation</td><td>$60</td></tr>
+            <tr><td>Specialist consultation</td><td>$95</td></tr>
+            <tr><td>Video consultation</td><td>$45</td></tr>
+            <tr><td>Complete blood count</td><td>$25</td></tr>
+            <tr><td>ECG</td><td>$40</td></tr>
+            <tr><td>Ultrasound</td><td>$85</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS -->
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Patient stories</p>
+          <h2>What our patients say</h2>
+        </div>
+        <div class="testimonials">
+          <figure>
+            <blockquote>“Booked online at 9 PM, saw the pediatrician the next morning. The whole visit took 40 minutes, including blood work.”</blockquote>
+            <figcaption>— Sample review, parent of patient</figcaption>
+          </figure>
+          <figure>
+            <blockquote>“The cardiologist explained everything clearly and my results were in the portal the same afternoon.”</blockquote>
+            <figcaption>— Sample review, cardiology patient</figcaption>
+          </figure>
+          <figure>
+            <blockquote>“Friendly staff, no long wait, and they sent a reminder the day before. Exactly how a clinic should work.”</blockquote>
+            <figcaption>— Sample review, family medicine</figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container narrow">
+        <div class="section-head">
+          <p class="eyebrow">FAQ</p>
+          <h2>Questions, answered</h2>
+        </div>
+        <div class="faq">
+          <details><summary>Do I need a referral to see a specialist?</summary><p>No. You can book any specialist directly. Some insurers require a referral for coverage, so check your plan or ask our front desk.</p></details>
+          <details><summary>How do I prepare for a blood test?</summary><p>For most tests, fast for 8–12 hours beforehand (water is fine). Bring a list of medications you take. Your booking confirmation includes specific instructions.</p></details>
+          <details><summary>Can I cancel or reschedule online?</summary><p>Yes. Use the link in your confirmation message up to 2 hours before your appointment, free of charge.</p></details>
+          <details><summary>Do you offer video consultations?</summary><p>Yes, for follow-ups, prescription renewals and many first consultations. Choose "Video consultation" when booking.</p></details>
+          <details><summary>When will I get my lab results?</summary><p>Most results are ready within 24 hours. You'll get a message as soon as they're available in your patient portal.</p></details>
+          <details><summary>What should I do in an emergency?</summary><p>For life-threatening emergencies call 911 immediately. For urgent questions, our 24/7 line is (555) 010-0200.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section section-alt">
+      <div class="container contact-wrap">
+        <div class="contact-info">
+          <p class="eyebrow">Visit us</p>
+          <h2>Contact &amp; location</h2>
+          <ul class="contact-list">
+            <li><span>📍</span><div><strong>Address</strong><br>120 Harbor Avenue, Suite 200<br>Springfield</div></li>
+            <li><span>📞</span><div><strong>Appointments</strong><br><a href="tel:+15550100100">(555) 010-0100</a></div></li>
+            <li><span>🚑</span><div><strong>24/7 urgent line</strong><br><a href="tel:+15550100200">(555) 010-0200</a></div></li>
+            <li><span>✉️</span><div><strong>Email</strong><br><a href="mailto:hello@example.com">hello@example.com</a></div></li>
+          </ul>
+          <table class="hours">
+            <caption>Opening hours</caption>
+            <tbody>
+              <tr><th scope="row">Monday – Friday</th><td>8:00 AM – 8:00 PM</td></tr>
+              <tr><th scope="row">Saturday</th><td>9:00 AM – 3:00 PM</td></tr>
+              <tr><th scope="row">Sunday</th><td>Closed (urgent line open)</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="map-card">
+          <div class="map-placeholder" role="img" aria-label="Map placeholder">
+            <svg viewBox="0 0 400 300" aria-hidden="true">
+              <rect width="400" height="300" fill="#e6f1f0"/>
+              <path d="M0 210 L400 150" stroke="#fff" stroke-width="22"/>
+              <path d="M140 0 L190 300" stroke="#fff" stroke-width="16"/>
+              <path d="M0 80 L400 110" stroke="#fff" stroke-width="10"/>
+              <rect x="230" y="40" width="70" height="50" rx="6" fill="#cfe5e2"/>
+              <rect x="40" y="230" width="80" height="50" rx="6" fill="#cfe5e2"/>
+              <circle cx="205" cy="160" r="16" fill="#0e7c7b"/>
+              <path d="M199 160h12M205 154v12" stroke="#fff" stroke-width="3"/>
+            </svg>
+            <a class="btn btn-ghost map-btn" href="https://www.openstreetmap.org" target="_blank" rel="noopener">Get directions</a>
+          </div>
+          <form class="contact-form" id="contact-form" novalidate>
+            <h3>Send us a message</h3>
+            <p class="muted small">For general questions only. Please don't include medical details here.</p>
+            <label>Name <input name="name" required autocomplete="name" /></label>
+            <label>Email or phone <input name="contact" required /></label>
+            <label>Message <textarea name="message" rows="3" required></textarea></label>
+            <label class="checkbox"><input type="checkbox" required /> I agree to the <a href="#">privacy policy</a>.</label>
+            <button class="btn btn-primary" type="submit">Send message</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <a href="#top" class="logo logo-light">
+          <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8"/><path d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z"/></svg></span>
+          <span class="logo-text">Nova <small>Medical Center</small></span>
+        </a>
+        <p class="small">Licensed healthcare provider · Prototype website</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="#services">Services</a><a href="#doctors">Doctors</a><a href="#insurance">Insurance</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="#">Privacy policy</a>
+      </nav>
+      <p class="small">In a medical emergency, call 911.</p>
+    </div>
+  </footer>
+
+  <button class="mobile-book btn btn-primary" data-open-booking>Book appointment</button>
+
+  <!-- BOOKING DIALOG -->
+  <dialog id="booking" aria-labelledby="booking-title">
+    <form method="dialog" class="booking-close-form"><button class="icon-btn" aria-label="Close booking">✕</button></form>
+    <h2 id="booking-title">Book an appointment</h2>
+    <ol class="steps" aria-label="Booking progress">
+      <li class="active">Service</li><li>Doctor</li><li>Time</li><li>Details</li>
+    </ol>
+    <div class="step-body" id="step-body"></div>
+    <div class="booking-footer">
+      <button class="btn btn-ghost" id="step-back" type="button">Back</button>
+      <button class="btn btn-primary" id="step-next" type="button" disabled>Continue</button>
+    </div>
+  </dialog>
+
+  <script src="app.js"></script>
+</body>
+</html>
