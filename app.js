@@ -1,6 +1,6 @@
 // Ghazi Medical Centre — website prototype
 // The booking and contact forms run only in the browser. Nothing entered here is sent anywhere.
-// Availability is simulated until the site is connected to a real booking system.
+// Slots are preferred times; the clinic confirms each request on WhatsApp.
 
 const SERVICES = [
   { id: 'general', icon: '👩‍⚕️', name: 'General Physician Check-up', who: 'Dr. Ruqiya Abbas',
@@ -46,7 +46,7 @@ toggle.addEventListener('click', () => {
 });
 nav.addEventListener('click', e => { if (e.target.tagName === 'A') { nav.classList.remove('open'); toggle.setAttribute('aria-expanded', false); } });
 
-/* ---------- Simulated availability ---------- */
+/* ---------- Clinic hours: Monday – Saturday, 5 PM – 10 PM ---------- */
 function nextOpenDays(n) {
   const out = []; const d = new Date(); d.setHours(0, 0, 0, 0);
   while (out.length < n) { if (d.getDay() !== 0) out.push(new Date(d)); d.setDate(d.getDate() + 1); }
@@ -59,16 +59,13 @@ function dayLabel(d) {
   if (diff === 1) return 'Tomorrow';
   return d.toLocaleDateString(undefined, { weekday: 'short', month: 'short', day: 'numeric' });
 }
-function hash(str) { let h = 0; for (const c of str) h = (h * 31 + c.charCodeAt(0)) | 0; return Math.abs(h); }
 function slotsFor(date, serviceId) {
-  // Dr. Abbas sees patients Monday – Saturday, 5 PM – 10 PM. Other hours are simulated until confirmed.
-  const HOURS = { general: [17, 22], gynae: [17, 22], pregnancy: [17, 22] };
-  const [start, end] = HOURS[serviceId] || [10, 18];
+  const [start, end] = [17, 22];
   const now = new Date();
   const out = [];
   for (let h = start; h < end; h++) for (const m of [0, 30]) {
     const t = new Date(date); t.setHours(h, m);
-    const taken = t <= new Date(now.getTime() + 60 * 60 * 1000) || hash(`${serviceId}-${date.toDateString()}-${h}-${m}`) % 3 === 0;
+    const taken = t <= new Date(now.getTime() + 60 * 60 * 1000);
     out.push({ taken, label: t.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }) });
   }
   return out;
