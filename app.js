@@ -4,7 +4,7 @@
 
 const SERVICES = [
   { id: 'general', icon: '👩‍⚕️', name: 'General Physician Check-up', who: 'Dr. Ruqiya Abbas',
-    desc: 'Consultation for fever, cough and flu, stomach problems, blood pressure, diabetes and other everyday health concerns, for the whole family.' },
+    desc: 'Check-ups and treatment for patients of all ages: fever, flu and sore throat, stomach problems, acidity and constipation, diabetes, high cholesterol, anaemia, headaches and allergies.' },
   { id: 'gynae', icon: '🩺', name: 'Gynaecology Consultation', who: 'Dr. Ruqiya Abbas',
     desc: 'Consultation with our Senior Gynaecologist for periods, PCOS, infertility concerns, menopause and other women\'s health problems.' },
   { id: 'pregnancy', icon: '🤰', name: 'Pregnancy Check-up', who: 'Dr. Ruqiya Abbas',
@@ -21,6 +21,7 @@ const SERVICES = [
     desc: 'A gentle facial that cleanses, exfoliates and hydrates, for fresh, glowing skin with no downtime.' },
 ];
 
+const CLINIC_WHATSAPP = '923000616809';
 const $ = (sel, root = document) => root.querySelector(sel);
 const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 const serviceById = Object.fromEntries(SERVICES.map(s => [s.id, s]));
@@ -68,7 +69,7 @@ function slotsFor(date, serviceId) {
   for (let h = start; h < end; h++) for (const m of [0, 30]) {
     const t = new Date(date); t.setHours(h, m);
     const taken = t <= new Date(now.getTime() + 60 * 60 * 1000) || hash(`${serviceId}-${date.toDateString()}-${h}-${m}`) % 3 === 0;
-    out.push({ taken, label: t.toLocaleTimeString(undefined, { hour: 'numeric', minute: '2-digit' }) });
+    out.push({ taken, label: t.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit' }) });
   }
   return out;
 }
@@ -97,8 +98,8 @@ const canContinue = () => [!!state.service, !!state.slot, true][state.step] ?? f
 
 function render() {
   stepEls.forEach((li, i) => { li.classList.toggle('active', i === state.step); li.classList.toggle('done', i < state.step); });
-  backBtn.style.visibility = state.step > 0 && state.step < 3 ? 'visible' : 'hidden';
-  nextBtn.textContent = state.step === 2 ? 'Confirm booking' : state.step === 3 ? 'Done' : 'Continue';
+  backBtn.style.visibility = state.step > 0 ? 'visible' : 'hidden';
+  nextBtn.textContent = state.step === 3 ? 'Close' : 'Continue';
   [renderService, renderTime, renderDetails, renderSuccess][state.step]();
   nextBtn.disabled = state.step < 3 && !canContinue();
 }
@@ -163,14 +164,31 @@ function renderDetails() {
   body.onclick = null;
 }
 
+function waBookingLink() {
+  const svc = serviceById[state.service];
+  const d = state.details;
+  const dateText = state.date.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+  const lines = [
+    'Assalam o Alaikum, I would like to book an appointment.',
+    `Service: ${svc.name}`,
+    `Preferred time: ${dateText}, ${state.slot.label}`,
+    `Name: ${d.name}`,
+    d.age ? `Age: ${d.age}` : '',
+    `Phone: ${d.phone}`,
+    `Please confirm by: ${d.reminder}`,
+  ].filter(Boolean);
+  return `https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(lines.join('\n'))}`;
+}
+
 function renderSuccess() {
   const first = esc((state.details.name || '').split(' ')[0]);
   body.innerHTML = `<div class="success">
-    <div class="check" aria-hidden="true">✓</div>
-    <h3>Request received${first ? ', ' + first : ''}!</h3>
-    <p class="muted">We'll confirm your appointment by ${esc(state.details.reminder)}.</p>
+    <div class="check wa" aria-hidden="true">💬</div>
+    <h3>Almost done${first ? ', ' + first : ''}!</h3>
+    <p class="muted">Send your request to the clinic on WhatsApp. We'll reply to confirm your appointment.</p>
     ${summaryHTML()}
-    <p class="small muted">Prototype: no booking was made and no data left your browser.</p>
+    <a class="btn btn-whatsapp btn-block" href="${waBookingLink()}" target="_blank" rel="noopener">Send request on WhatsApp</a>
+    <p class="small muted" style="margin-top:.8rem">No WhatsApp? Call us at <a href="tel:+923000616809">+92 300 0616809</a>.</p>
   </div>`;
   body.onclick = null;
 }
@@ -212,6 +230,8 @@ $('#contact-form').addEventListener('submit', e => {
   });
   const status = f.querySelector('.form-status');
   if (!ok) { status.textContent = 'Please fill in the highlighted fields.'; status.style.color = 'var(--coral)'; return; }
-  status.style.color = ''; status.textContent = 'Thank you! We will get back to you soon. (Prototype: nothing was sent.)';
+  const text = `Assalam o Alaikum, my name is ${f.name.value.trim()} (${f.contact.value.trim()}).\n${f.message.value.trim()}`;
+  window.open(`https://wa.me/${CLINIC_WHATSAPP}?text=${encodeURIComponent(text)}`, '_blank', 'noopener');
+  status.style.color = ''; status.textContent = 'WhatsApp is opening with your message. Press Send there and we will reply soon.';
   f.reset();
 });

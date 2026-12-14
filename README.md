@@ -4,7 +4,7 @@ A prototype website for Ghazi Medical Centre. It is a static site (HTML, CSS and
 
 **Live demo:** https://mehhdiii.github.io/medical-center-site/
 
-> This is a prototype. Details shown with a yellow dashed highlight are placeholders. The booking and contact forms run only in the browser and send nothing.
+> This is a prototype. Details shown with a yellow dashed highlight are placeholders. Booking requests open WhatsApp with a pre-filled message to the clinic (+92 300 0616809). The contact form is a demo and sends nothing.
 
 ## Contents
 - Services: general physician, gynaecology consultation, pregnancy check-up, ultrasound, cardiologist (on call), psychologist, physiotherapy and HydraFacial
@@ -14,8 +14,8 @@ A prototype website for Ghazi Medical Centre. It is a static site (HTML, CSS and
 - Mobile-first layout and a sticky booking button on mobile
 
 ## Still needed from the clinic
-- WhatsApp number; hours for ultrasound, HydraFacial and how to reach the on-call cardiologist
-- Dr. Abbas's photo, qualifications and a short bio
+- hours for ultrasound, HydraFacial and how to reach the on-call cardiologist
+- Dr. Abbas's photo and any further qualifications (e.g. FCPS)
 - Names of the cardiologist, psychologist and physiotherapist (if they should be listed)
 - Confirmation of the services list; prices if they should be shown
 

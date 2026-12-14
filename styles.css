@@ -273,3 +273,15 @@ dialog[open] { display: flex; flex-direction: column; animation: pop .2s ease-ou
   .hours th, .hours td { display: block; border: 0; padding: 0; text-align: left; }
   .hours th { font-weight: 600; }
 }
+
+/* WhatsApp */
+.btn-whatsapp { background: #25d366; color: #fff; margin-top: .4rem; }
+.btn-whatsapp:hover { background: #1ebe5b; }
+.success .check.wa { background: #e6f9ee; }
+.wa-float { position: fixed; right: 1.2rem; bottom: 1.2rem; z-index: 45; display: flex; align-items: center; gap: .5rem; background: #25d366; color: #fff; text-decoration: none; font-weight: 700; border-radius: 999px; padding: .7rem 1.1rem .7rem .8rem; box-shadow: 0 10px 25px rgba(37,211,102,.4); }
+.wa-float svg { width: 28px; height: 28px; }
+.wa-float:hover { background: #1ebe5b; }
+@media (max-width: 960px) { .wa-float { bottom: 5.4rem; padding: .75rem; } .wa-float span { display: none; } }
+.doc-quals { font-weight: 600; color: var(--ink-2); margin: 0 0 .4rem; }
+.doc-rating { font-weight: 700; color: #b7791f; margin: 0 0 1rem; }
+.doc-rating span { color: var(--ink-2); font-weight: 400; font-size: .92rem; }
