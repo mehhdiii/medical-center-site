@@ -3,6 +3,8 @@
 // Availability is simulated until the site is connected to a real booking system.
 
 const SERVICES = [
+  { id: 'general', icon: '👩‍⚕️', name: 'General Physician', who: 'Dr. Ruqiya Abbas',
+    desc: 'Consultation for fever, cough and flu, stomach problems, blood pressure, diabetes and other everyday health concerns, for the whole family.' },
   { id: 'gynae', icon: '🩺', name: 'Gynaecology Consultation', who: 'Dr. Ruqiya Abbas',
     desc: 'Consultation with our Senior Gynaecologist for periods, PCOS, infertility concerns, menopause and other women\'s health problems.' },
   { id: 'pregnancy', icon: '🤰', name: 'Pregnancy Check-up', who: 'Dr. Ruqiya Abbas',
@@ -59,7 +61,7 @@ function dayLabel(d) {
 function hash(str) { let h = 0; for (const c of str) h = (h * 31 + c.charCodeAt(0)) | 0; return Math.abs(h); }
 function slotsFor(date, serviceId) {
   // Dr. Abbas sees patients Monday – Saturday, 5 PM – 10 PM. Other hours are simulated until confirmed.
-  const HOURS = { gynae: [17, 22], pregnancy: [17, 22] };
+  const HOURS = { general: [17, 22], gynae: [17, 22], pregnancy: [17, 22] };
   const [start, end] = HOURS[serviceId] || [10, 18];
   const now = new Date();
   const out = [];

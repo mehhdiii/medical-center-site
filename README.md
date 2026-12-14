@@ -7,8 +7,8 @@ A prototype website for Ghazi Medical Centre. It is a static site (HTML, CSS and
 > This is a prototype. Details shown with a yellow dashed highlight are placeholders. The booking and contact forms run only in the browser and send nothing.
 
 ## Contents
-- Services: gynaecology consultation, pregnancy check-up, ultrasound, cardiologist (on call), psychologist, physiotherapy and HydraFacial
-- Doctor profile: Dr. Ruqiya Abbas, Senior Gynaecologist
+- Services: general physician, gynaecology consultation, pregnancy check-up, ultrasound, cardiologist (on call), psychologist, physiotherapy and HydraFacial
+- Doctor profile: Dr. Ruqiya Abbas, Senior Gynaecologist & General Physician
 - A 3-step booking flow (service → date and time → details) with a choice of WhatsApp, SMS or phone-call confirmation
 - FAQ, contact details, clinic hours and a contact form
 - Mobile-first layout and a sticky booking button on mobile
