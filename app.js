@@ -11,10 +11,10 @@ const SERVICES = [
     desc: 'Ultrasound scanning on site, including pregnancy scans, so you don\'t need to go elsewhere.' },
   { id: 'cardiology', icon: '❤️', name: 'Cardiologist (On Call)', who: 'Cardiologist on call',
     desc: 'A cardiologist is available on call for heart concerns such as chest pain, palpitations and high blood pressure. Book a time and we\'ll confirm it with you.' },
-  { id: 'psychology', icon: '🧠', name: 'Psychologist', who: 'Psychologist',
-    desc: 'Confidential sessions for stress, anxiety, low mood and other emotional difficulties, in a safe and private setting.' },
-  { id: 'physio', icon: '🦵', name: 'Physiotherapy', who: 'Physiotherapist',
-    desc: 'Treatment and exercise plans for back and joint pain, injuries, and recovery after surgery or pregnancy.' },
+  { id: 'psychology', icon: '🧠', name: 'Psychologist', who: 'Psychologist (by appointment)',
+    desc: 'Confidential sessions for stress, anxiety, low mood and other emotional difficulties, in a safe and private setting. By appointment only.' },
+  { id: 'physio', icon: '🦵', name: 'Physiotherapy', who: 'Physiotherapist (by appointment)',
+    desc: 'Treatment and exercise plans for back and joint pain, injuries, and recovery after surgery or pregnancy. By appointment only.' },
   { id: 'hydrafacial', icon: '✨', name: 'HydraFacial', who: 'Skin care',
     desc: 'A gentle facial that cleanses, exfoliates and hydrates, for fresh, glowing skin with no downtime.' },
 ];
@@ -58,7 +58,9 @@ function dayLabel(d) {
 }
 function hash(str) { let h = 0; for (const c of str) h = (h * 31 + c.charCodeAt(0)) | 0; return Math.abs(h); }
 function slotsFor(date, serviceId) {
-  const [start, end] = [10, 18];
+  // Dr. Abbas sees patients Monday – Saturday, 5 PM – 10 PM. Other hours are simulated until confirmed.
+  const HOURS = { gynae: [17, 22], pregnancy: [17, 22] };
+  const [start, end] = HOURS[serviceId] || [10, 18];
   const now = new Date();
   const out = [];
   for (let h = start; h < end; h++) for (const m of [0, 30]) {

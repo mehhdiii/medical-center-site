@@ -14,7 +14,7 @@ A prototype website for Ghazi Medical Centre. It is a static site (HTML, CSS and
 - Mobile-first layout and a sticky booking button on mobile
 
 ## Still needed from the clinic
-- Address, phone and WhatsApp number, clinic hours for each service
+- Address, phone and WhatsApp number; hours for ultrasound, HydraFacial and how to reach the on-call cardiologist
 - Dr. Abbas's photo, qualifications and a short bio
 - Names of the cardiologist, psychologist and physiotherapist (if they should be listed)
 - Confirmation of the services list; prices if they should be shown

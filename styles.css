@@ -267,3 +267,4 @@ dialog[open] { display: flex; flex-direction: column; animation: pop .2s ease-ou
 @media (max-width: 960px) { .call-link { display: none; } }
 @media (max-width: 540px) { .why { grid-template-columns: 1fr; } }
 @media (max-width: 960px) { .doctor-feature { grid-template-columns: 1fr; gap: 2rem; } .doctor-photo { max-width: 260px; } }
+.doc-hours { font-weight: 600; margin: -.2rem 0 .8rem; }
