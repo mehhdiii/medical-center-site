@@ -14,7 +14,7 @@ A prototype website for Ghazi Medical Centre. It is a static site (HTML, CSS and
 - Mobile-first layout and a sticky booking button on mobile
 
 ## Still needed from the clinic
-- hours for ultrasound, HydraFacial and how to reach the on-call cardiologist
+- hours for ultrasound, HydraFacial 
 - Dr. Abbas's photo and any further qualifications (e.g. FCPS)
 - Names of the cardiologist, psychologist and physiotherapist (if they should be listed)
 - Confirmation of the services list; prices if they should be shown
