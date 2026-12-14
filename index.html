@@ -3,33 +3,28 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Nova Medical Center — Care for the whole family</title>
-  <meta name="description" content="Nova Medical Center: family medicine, cardiology, pediatrics, women's health, lab and imaging. Book an appointment online in under a minute." />
-  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230e7c7b'/><path d='M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z' fill='white'/></svg>" />
+  <title>Ghazi Medical Centre — Gynaecology, Ultrasound &amp; HydraFacial</title>
+  <meta name="description" content="Ghazi Medical Centre: gynaecology consultations with Dr. Ruqiya Abbas (Senior Gynaecologist), ultrasound on site, and HydraFacial treatments. Book an appointment online." />
+  <link rel="icon" href="assets/favicon.png" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <div class="demo-banner">Prototype — fictional clinic, sample data. Bookings are not sent anywhere.</div>
+  <div class="demo-banner">Website prototype. Details marked <span class="ph">like this</span> are placeholders, and bookings are not sent anywhere yet.</div>
 
   <header class="site-header">
     <div class="container header-inner">
-      <a href="#top" class="logo" aria-label="Nova Medical Center home">
-        <span class="logo-mark" aria-hidden="true">
-          <svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8"/><path d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z"/></svg>
-        </span>
-        <span class="logo-text">Nova <small>Medical Center</small></span>
+      <a href="#top" class="logo" aria-label="Ghazi Medical Centre home">
+        <img src="assets/logo.jpg" alt="" class="logo-img" width="44" height="44" />
+        <span class="logo-text">Ghazi <small>Medical Centre</small></span>
       </a>
       <nav class="main-nav" id="main-nav" aria-label="Main">
         <a href="#services">Services</a>
-        <a href="#doctors">Doctors</a>
-        <a href="#insurance">Insurance</a>
+        <a href="#doctor">Our Doctor</a>
         <a href="#faq">FAQ</a>
         <a href="#contact">Contact</a>
       </nav>
       <div class="header-actions">
-        <a href="tel:+15550100200" class="emergency-link" aria-label="Emergency line">
-          <span class="pulse" aria-hidden="true"></span> 24/7: (555) 010-0200
-        </a>
+        <a href="#contact" class="call-link">📞 <span class="ph">Phone number</span></a>
         <button class="btn btn-primary" data-open-booking>Book appointment</button>
         <button class="nav-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
           <span></span><span></span><span></span>
@@ -43,32 +38,29 @@
     <section class="hero">
       <div class="container hero-inner">
         <div class="hero-copy">
-          <p class="eyebrow">Accepting new patients</p>
-          <h1>Care for the whole family, <span>without the wait.</span></h1>
-          <p class="lead">Twelve specialists, an on-site lab and imaging, all under one roof. Book online in under a minute and get a reminder before your visit.</p>
+          <p class="eyebrow">Women's health · Ultrasound · Skin care</p>
+          <h1>Caring hands for <span>every stage of life.</span></h1>
+          <p class="lead">Consult Senior Gynaecologist <strong>Dr. Ruqiya Abbas</strong>, get your ultrasound done in the same visit, and relax with a HydraFacial, all at one clinic.</p>
           <div class="hero-ctas">
             <button class="btn btn-primary btn-lg" data-open-booking>Book an appointment</button>
-            <a href="#doctors" class="btn btn-ghost btn-lg">Find a doctor</a>
+            <a href="#services" class="btn btn-ghost btn-lg">View services</a>
           </div>
           <ul class="hero-proof">
-            <li><strong>4.9</strong> ★ from 1,200+ patient reviews</li>
-            <li><strong>Same-day</strong> appointments available</li>
+            <li>✔ Consultation and ultrasound under one roof</li>
+            <li>✔ Private, respectful care</li>
           </ul>
         </div>
         <div class="hero-card" aria-label="Clinic at a glance">
+          <img src="assets/logo.jpg" alt="Ghazi Medical Centre logo" class="hero-logo" width="140" height="140" />
           <div class="glance-row">
             <div class="glance-icon">🕘</div>
-            <div><strong>Open today</strong><br><span id="today-hours">8:00 AM – 8:00 PM</span></div>
+            <div><strong>Clinic hours</strong><br><span class="ph">Days and timings</span></div>
           </div>
           <div class="glance-row">
             <div class="glance-icon">📍</div>
-            <div><strong>120 Harbor Avenue</strong><br>Free parking · Wheelchair accessible</div>
+            <div><strong>Location</strong><br><span class="ph">Clinic address</span></div>
           </div>
-          <div class="glance-row">
-            <div class="glance-icon">🩺</div>
-            <div><strong>Next available slot</strong><br><span id="next-slot">Today, 2:30 PM</span></div>
-          </div>
-          <button class="btn btn-primary btn-block" data-open-booking>Reserve this slot</button>
+          <button class="btn btn-primary btn-block" data-open-booking>Book your visit</button>
         </div>
       </div>
     </section>
@@ -78,84 +70,45 @@
       <div class="container">
         <div class="section-head">
           <p class="eyebrow">Our services</p>
-          <h2>Specialist care, one address</h2>
-          <p>From routine check-ups to diagnostics, your records follow you between departments, so you never repeat your story.</p>
+          <h2>What we offer</h2>
+          <p>Specialist care for women and on-site diagnostics, along with skin treatments, so you get what you need without going to another clinic.</p>
         </div>
         <div class="services-grid" id="services-grid"></div>
       </div>
     </section>
 
-    <!-- DOCTORS -->
-    <section id="doctors" class="section section-alt">
+    <!-- DOCTOR -->
+    <section id="doctor" class="section section-alt">
       <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Our team</p>
-          <h2>Meet our doctors</h2>
-          <p>Board-certified physicians who take the time to listen.</p>
-        </div>
-        <div class="filter-bar" role="group" aria-label="Filter doctors by department" id="doctor-filters"></div>
-        <div class="doctors-grid" id="doctors-grid"></div>
-      </div>
-    </section>
-
-    <!-- WHY US / STATS -->
-    <section class="section stats-section">
-      <div class="container stats">
-        <div><strong>15+</strong><span>years serving the community</span></div>
-        <div><strong>12</strong><span>specialists on staff</span></div>
-        <div><strong>&lt;15 min</strong><span>average waiting time</span></div>
-        <div><strong>24/7</strong><span>emergency phone line</span></div>
-      </div>
-    </section>
-
-    <!-- INSURANCE -->
-    <section id="insurance" class="section">
-      <div class="container insurance-wrap">
-        <div>
-          <p class="eyebrow">Insurance &amp; pricing</p>
-          <h2>Clear prices, no surprises</h2>
-          <p>We work with most major insurers. Not insured? Here are our self-pay prices for common visits.</p>
-          <div class="insurers">
-            <span>BlueShield</span><span>MediCare+</span><span>Allianz Care</span><span>Cigna</span><span>AXA Health</span><span>Aetna</span>
+        <div class="doctor-feature">
+          <div class="doctor-photo" aria-hidden="true">
+            <span>RA</span>
+            <small class="ph">Doctor's photo</small>
           </div>
-          <p class="muted small">Don't see your insurer? <a href="#contact">Contact us</a>; we'll check for you.</p>
+          <div>
+            <p class="eyebrow">Meet our doctor</p>
+            <h2>Dr. Ruqiya Abbas</h2>
+            <p class="role">Senior Gynaecologist</p>
+            <p class="ph-block"><span class="ph">Qualifications, e.g. MBBS, FCPS (Obs &amp; Gynae)</span></p>
+            <p class="ph-block"><span class="ph">Short introduction: years of experience, areas of interest and hospitals worked at</span></p>
+            <ul class="tick-list">
+              <li>Gynaecology consultations</li>
+              <li>Pregnancy check-ups</li>
+              <li>Ultrasound in the same visit</li>
+            </ul>
+            <button class="btn btn-primary" data-open-booking data-book-service="gynae">Book with Dr. Abbas</button>
+          </div>
         </div>
-        <table class="price-table">
-          <caption class="sr-only">Self-pay prices</caption>
-          <thead><tr><th>Service</th><th>Self-pay from</th></tr></thead>
-          <tbody>
-            <tr><td>General consultation</td><td>$60</td></tr>
-            <tr><td>Specialist consultation</td><td>$95</td></tr>
-            <tr><td>Video consultation</td><td>$45</td></tr>
-            <tr><td>Complete blood count</td><td>$25</td></tr>
-            <tr><td>ECG</td><td>$40</td></tr>
-            <tr><td>Ultrasound</td><td>$85</td></tr>
-          </tbody>
-        </table>
       </div>
     </section>
 
-    <!-- TESTIMONIALS -->
-    <section class="section section-alt">
-      <div class="container">
-        <div class="section-head">
-          <p class="eyebrow">Patient stories</p>
-          <h2>What our patients say</h2>
-        </div>
-        <div class="testimonials">
-          <figure>
-            <blockquote>“Booked online at 9 PM, saw the pediatrician the next morning. The whole visit took 40 minutes, including blood work.”</blockquote>
-            <figcaption>— Sample review, parent of patient</figcaption>
-          </figure>
-          <figure>
-            <blockquote>“The cardiologist explained everything clearly and my results were in the portal the same afternoon.”</blockquote>
-            <figcaption>— Sample review, cardiology patient</figcaption>
-          </figure>
-          <figure>
-            <blockquote>“Friendly staff, no long wait, and they sent a reminder the day before. Exactly how a clinic should work.”</blockquote>
-            <figcaption>— Sample review, family medicine</figcaption>
-          </figure>
-        </div>
+    <!-- WHY US -->
+    <section class="section why-section">
+      <div class="container why">
+        <div><span>🤝</span><strong>Personal care</strong><p>You see a senior gynaecologist and get time to ask your questions.</p></div>
+        <div><span>🩻</span><strong>Ultrasound on site</strong><p>No separate trip to a lab for your scan.</p></div>
+        <div><span>🔒</span><strong>Privacy first</strong><p>Your consultation and reports stay confidential.</p></div>
+        <div><span>📅</span><strong>Easy booking</strong><p>Choose a time online and come in when it's your turn.</p></div>
       </div>
     </section>
 
@@ -167,12 +120,12 @@
           <h2>Questions, answered</h2>
         </div>
         <div class="faq">
-          <details><summary>Do I need a referral to see a specialist?</summary><p>No. You can book any specialist directly. Some insurers require a referral for coverage, so check your plan or ask our front desk.</p></details>
-          <details><summary>How do I prepare for a blood test?</summary><p>For most tests, fast for 8–12 hours beforehand (water is fine). Bring a list of medications you take. Your booking confirmation includes specific instructions.</p></details>
-          <details><summary>Can I cancel or reschedule online?</summary><p>Yes. Use the link in your confirmation message up to 2 hours before your appointment, free of charge.</p></details>
-          <details><summary>Do you offer video consultations?</summary><p>Yes, for follow-ups, prescription renewals and many first consultations. Choose "Video consultation" when booking.</p></details>
-          <details><summary>When will I get my lab results?</summary><p>Most results are ready within 24 hours. You'll get a message as soon as they're available in your patient portal.</p></details>
-          <details><summary>What should I do in an emergency?</summary><p>For life-threatening emergencies call 911 immediately. For urgent questions, our 24/7 line is (555) 010-0200.</p></details>
+          <details><summary>Do I need an appointment?</summary><p>We recommend booking so you don't have to wait. You can book online or call us at <span class="ph">phone number</span>.</p></details>
+          <details><summary>What should I bring to my consultation?</summary><p>An ID card, any previous reports or ultrasound scans, and a list of medicines you take.</p></details>
+          <details><summary>Do I need to prepare for an ultrasound?</summary><p>Some scans need a full bladder and others don't. We'll tell you what to do when we confirm your appointment.</p></details>
+          <details><summary>How long does a HydraFacial take, and is there downtime?</summary><p>A session usually takes 30–60 minutes. Most people can go back to normal activities straight away.</p></details>
+          <details><summary>How can I cancel or reschedule?</summary><p>Call or message us at <span class="ph">phone / WhatsApp number</span> and we'll move your appointment.</p></details>
+          <details><summary>What should I do in an emergency?</summary><p>If you have heavy bleeding, severe pain or another emergency, go to the nearest hospital emergency department straight away.</p></details>
         </div>
       </div>
     </section>
@@ -184,45 +137,29 @@
           <p class="eyebrow">Visit us</p>
           <h2>Contact &amp; location</h2>
           <ul class="contact-list">
-            <li><span>📍</span><div><strong>Address</strong><br>120 Harbor Avenue, Suite 200<br>Springfield</div></li>
-            <li><span>📞</span><div><strong>Appointments</strong><br><a href="tel:+15550100100">(555) 010-0100</a></div></li>
-            <li><span>🚑</span><div><strong>24/7 urgent line</strong><br><a href="tel:+15550100200">(555) 010-0200</a></div></li>
-            <li><span>✉️</span><div><strong>Email</strong><br><a href="mailto:hello@example.com">hello@example.com</a></div></li>
+            <li><span>📍</span><div><strong>Address</strong><br><span class="ph">Clinic address</span></div></li>
+            <li><span>📞</span><div><strong>Phone</strong><br><span class="ph">Phone number</span></div></li>
+            <li><span>💬</span><div><strong>WhatsApp</strong><br><span class="ph">WhatsApp number</span></div></li>
           </ul>
           <table class="hours">
-            <caption>Opening hours</caption>
+            <caption>Clinic hours</caption>
             <tbody>
-              <tr><th scope="row">Monday – Friday</th><td>8:00 AM – 8:00 PM</td></tr>
-              <tr><th scope="row">Saturday</th><td>9:00 AM – 3:00 PM</td></tr>
-              <tr><th scope="row">Sunday</th><td>Closed (urgent line open)</td></tr>
+              <tr><th scope="row">Gynaecology (Dr. Abbas)</th><td><span class="ph">Days and timings</span></td></tr>
+              <tr><th scope="row">Ultrasound</th><td><span class="ph">Days and timings</span></td></tr>
+              <tr><th scope="row">HydraFacial</th><td><span class="ph">Days and timings</span></td></tr>
             </tbody>
           </table>
         </div>
-        <div class="map-card">
-          <div class="map-placeholder" role="img" aria-label="Map placeholder">
-            <svg viewBox="0 0 400 300" aria-hidden="true">
-              <rect width="400" height="300" fill="#e6f1f0"/>
-              <path d="M0 210 L400 150" stroke="#fff" stroke-width="22"/>
-              <path d="M140 0 L190 300" stroke="#fff" stroke-width="16"/>
-              <path d="M0 80 L400 110" stroke="#fff" stroke-width="10"/>
-              <rect x="230" y="40" width="70" height="50" rx="6" fill="#cfe5e2"/>
-              <rect x="40" y="230" width="80" height="50" rx="6" fill="#cfe5e2"/>
-              <circle cx="205" cy="160" r="16" fill="#0e7c7b"/>
-              <path d="M199 160h12M205 154v12" stroke="#fff" stroke-width="3"/>
-            </svg>
-            <a class="btn btn-ghost map-btn" href="https://www.openstreetmap.org" target="_blank" rel="noopener">Get directions</a>
-          </div>
-          <form class="contact-form" id="contact-form" novalidate>
-            <h3>Send us a message</h3>
-            <p class="muted small">For general questions only. Please don't include medical details here.</p>
-            <label>Name <input name="name" required autocomplete="name" /></label>
-            <label>Email or phone <input name="contact" required /></label>
-            <label>Message <textarea name="message" rows="3" required></textarea></label>
-            <label class="checkbox"><input type="checkbox" required /> I agree to the <a href="#">privacy policy</a>.</label>
-            <button class="btn btn-primary" type="submit">Send message</button>
-            <p class="form-status" role="status" aria-live="polite"></p>
-          </form>
-        </div>
+        <form class="contact-form" id="contact-form" novalidate>
+          <h3>Send us a message</h3>
+          <p class="muted small">For general questions only. Please don't include medical details here.</p>
+          <label>Name <input name="name" required autocomplete="name" /></label>
+          <label>Phone <input name="contact" type="tel" required autocomplete="tel" /></label>
+          <label>Message <textarea name="message" rows="3" required></textarea></label>
+          <label class="checkbox"><input type="checkbox" required /> I agree to be contacted about my enquiry.</label>
+          <button class="btn btn-primary" type="submit">Send message</button>
+          <p class="form-status" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
   </main>
@@ -231,15 +168,14 @@
     <div class="container footer-inner">
       <div>
         <a href="#top" class="logo logo-light">
-          <span class="logo-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><rect width="32" height="32" rx="8"/><path d="M13 7h6v6h6v6h-6v6h-6v-6H7v-6h6z"/></svg></span>
-          <span class="logo-text">Nova <small>Medical Center</small></span>
+          <img src="assets/logo.jpg" alt="" class="logo-img" width="44" height="44" />
+          <span class="logo-text">Ghazi <small>Medical Centre</small></span>
         </a>
-        <p class="small">Licensed healthcare provider · Prototype website</p>
       </div>
       <nav aria-label="Footer">
-        <a href="#services">Services</a><a href="#doctors">Doctors</a><a href="#insurance">Insurance</a><a href="#faq">FAQ</a><a href="#contact">Contact</a><a href="#">Privacy policy</a>
+        <a href="#services">Services</a><a href="#doctor">Our Doctor</a><a href="#faq">FAQ</a><a href="#contact">Contact</a>
       </nav>
-      <p class="small">In a medical emergency, call 911.</p>
+      <p class="small">© <span id="year"></span> Ghazi Medical Centre</p>
     </div>
   </footer>
 
@@ -250,7 +186,7 @@
     <form method="dialog" class="booking-close-form"><button class="icon-btn" aria-label="Close booking">✕</button></form>
     <h2 id="booking-title">Book an appointment</h2>
     <ol class="steps" aria-label="Booking progress">
-      <li class="active">Service</li><li>Doctor</li><li>Time</li><li>Details</li>
+      <li class="active">Service</li><li>Time</li><li>Details</li>
     </ol>
     <div class="step-body" id="step-body"></div>
     <div class="booking-footer">

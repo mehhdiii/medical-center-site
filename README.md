@@ -1,18 +1,22 @@
-# Nova Medical Center — website prototype
+# Ghazi Medical Centre — website prototype
 
-A prototype website for a medical center. It is a static site (HTML, CSS and plain JavaScript) with no build step.
+A prototype website for Ghazi Medical Centre. It is a static site (HTML, CSS and plain JavaScript) with no build step.
 
 **Live demo:** https://mehhdiii.github.io/medical-center-site/
 
-> The clinic, its doctors, prices and reviews are fictional sample data. The booking and contact forms run only in the browser and send nothing.
+> This is a prototype. Details shown with a yellow dashed highlight are placeholders. The booking and contact forms run only in the browser and send nothing.
 
-## Features
-- Services overview, with a "Book" link on each service
-- Doctor profiles you can filter by department
-- A 4-step booking flow (service → doctor → date and time → details), with in-person or video visits and a choice of reminder channel
-- Insurance list and self-pay price table
-- Patient testimonials, FAQ, contact details, opening hours and a contact form
-- Mobile-first layout, a sticky booking button on mobile, and accessible markup
+## Contents
+- Services: gynaecology consultation, pregnancy check-up, ultrasound and HydraFacial
+- Doctor profile: Dr. Ruqiya Abbas, Senior Gynaecologist
+- A 3-step booking flow (service → date and time → details) with a choice of WhatsApp, SMS or phone-call confirmation
+- FAQ, contact details, clinic hours and a contact form
+- Mobile-first layout and a sticky booking button on mobile
+
+## Still needed from the clinic
+- Address, phone and WhatsApp number, clinic hours for each service
+- Dr. Abbas's photo, qualifications and a short bio
+- Confirmation of the services list; prices if they should be shown
 
 ## Run locally
 ```bash
@@ -21,12 +25,6 @@ python3 -m http.server 8000
 Then open http://localhost:8000
 
 ## Customize
-- Services and doctors: the `SERVICES` and `DOCTORS` arrays at the top of `app.js`
+- Services: the `SERVICES` array in `app.js`
 - Colors: the CSS variables at the top of `styles.css`
-- Text, prices, hours and address: `index.html`
-
-## Going to production
-- Connect booking to a real scheduler, such as Cal.com or Calendly, or to the clinic's own system
-- Connect the contact form to a form service, such as Formspree
-- Replace the placeholder map with a real map embed
-- Store no patient medical data on GitHub Pages. Use a compliant backend (HIPAA, GDPR or local law)
+- Text and placeholders: `index.html` (search for `class="ph"`)
