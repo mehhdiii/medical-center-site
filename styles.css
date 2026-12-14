@@ -264,7 +264,12 @@ dialog[open] { display: flex; flex-direction: column; animation: pop .2s ease-ou
 .tick-list { list-style: none; padding: 0; margin: 1rem 0 1.5rem; display: grid; gap: .4rem; }
 .tick-list li::before { content: "✔"; color: var(--teal); font-weight: 700; margin-right: .5rem; }
 .contact-wrap { align-items: start; }
-@media (max-width: 960px) { .call-link { display: none; } }
+@media (max-width: 960px) { .call-link { font-size: 1.4rem; } .call-num { display: none; } }
 @media (max-width: 540px) { .why { grid-template-columns: 1fr; } }
 @media (max-width: 960px) { .doctor-feature { grid-template-columns: 1fr; gap: 2rem; } .doctor-photo { max-width: 260px; } }
 .doc-hours { font-weight: 600; margin: -.2rem 0 .8rem; }
+@media (max-width: 540px) {
+  .hours tr { display: block; padding: .55rem 0; border-bottom: 1px solid var(--line); }
+  .hours th, .hours td { display: block; border: 0; padding: 0; text-align: left; }
+  .hours th { font-weight: 600; }
+}

@@ -3,7 +3,7 @@
 // Availability is simulated until the site is connected to a real booking system.
 
 const SERVICES = [
-  { id: 'general', icon: '👩‍⚕️', name: 'General Physician', who: 'Dr. Ruqiya Abbas',
+  { id: 'general', icon: '👩‍⚕️', name: 'General Physician Check-up', who: 'Dr. Ruqiya Abbas',
     desc: 'Consultation for fever, cough and flu, stomach problems, blood pressure, diabetes and other everyday health concerns, for the whole family.' },
   { id: 'gynae', icon: '🩺', name: 'Gynaecology Consultation', who: 'Dr. Ruqiya Abbas',
     desc: 'Consultation with our Senior Gynaecologist for periods, PCOS, infertility concerns, menopause and other women\'s health problems.' },
